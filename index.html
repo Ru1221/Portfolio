@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rushikesh Nargale | AI Automation Specialist, Pune</title>
   <meta name="description" content="Rushikesh Nargale is an AI Automation Specialist in Pune. He builds workflow automation, AI assistants, custom business apps, dashboards (Zoho, Tally) and websites." />
-  <meta name="theme-color" content="#081226" />
+  <meta name="theme-color" content="#15110d" />
   <link rel="canonical" href="https://ru1221.github.io/Portfolio/" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Caveat:wght@600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/rushikesh-cutout.webp" />
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Rushikesh Nargale | AI Automation Specialist" />
   <meta property="og:description" content="Workflow automation, AI assistants, custom business apps, dashboards and websites." />
@@ -32,266 +33,255 @@
     "sameAs": ["https://www.linkedin.com/in/rushikesh-nargale-945586288/", "https://github.com/Ru1221", "https://rushitech-ai.onrender.com"]
   }
   </script>
-  <style>
-    :root { --bg:#081226; --bg2:#0c1b3a; --surface:#0f2144; --line:rgba(255,255,255,.1); --text:#f1f5fb; --muted:#a9b8d0; --brand:#2f80ff; --accent:#22d3ee; --r:16px; --max:1120px; }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:72px}
-    body{margin:0;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased}
-    h1,h2,h3{font-family:Sora,"DM Sans",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.15;margin:0}
-    a{color:inherit}
-    img{max-width:100%;display:block}
-    :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
-    .wrap{width:min(var(--max),calc(100% - 40px));margin:0 auto}
-    .skip{position:absolute;left:-999px;top:8px;background:#fff;color:#081226;padding:10px 14px;border-radius:8px;z-index:100}.skip:focus{left:8px}
-
-    header.site{position:sticky;top:0;z-index:60;background:#081226;border-bottom:1px solid var(--line)}
-    .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
-    .brand{display:flex;align-items:center;gap:10px;font-family:Sora,sans-serif;font-weight:700;text-decoration:none;white-space:nowrap}
-    .brand img{width:28px;height:28px;border-radius:50%;object-fit:cover}
-    nav.primary ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
-    nav.primary a{display:block;padding:6px 10px;border-radius:8px;color:var(--muted);text-decoration:none;font-size:13.5px;white-space:nowrap}
-    nav.primary a:hover,nav.primary a[aria-current="true"]{color:#fff;background:rgba(255,255,255,.07)}
-    .menu-btn{display:none;background:none;border:1px solid var(--line);color:#fff;border-radius:10px;padding:6px 12px;font:inherit;cursor:pointer}
-
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;transition:transform .15s ease,background .15s ease;white-space:nowrap}
-    .btn:hover{transform:translateY(-1px)}
-    .btn-primary{background:var(--brand);color:#fff}.btn-primary:hover{background:#1d62d6}
-    .btn-ghost{border-color:rgba(255,255,255,.25);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.07)}
-
-    .hero{padding:72px 0 56px;background:radial-gradient(900px 420px at 88% -10%,rgba(47,128,255,.3),transparent 60%),radial-gradient(600px 300px at 0% 100%,rgba(34,211,238,.12),transparent 60%)}
-    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
-    .eyebrow{display:inline-block;color:var(--accent);font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border:1px solid rgba(34,211,238,.3);border-radius:999px;background:rgba(34,211,238,.08);margin:0 0 18px}
-    h1{font-size:clamp(2.1rem,4.6vw,3.5rem);font-weight:800;margin-bottom:18px}
-    h1 em{font-style:normal;color:var(--accent)}
-    .lead{color:var(--muted);font-size:1.08rem;max-width:58ch;margin:0 0 26px}
-    .actions{display:flex;flex-wrap:wrap;gap:12px}
-    .portrait{position:relative;max-width:360px;margin-inline:auto}
-    .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:24px;border:1px solid var(--line);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
-    .portrait .tag{margin-top:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-    .portrait .tag strong{display:block;font-family:Sora,sans-serif;font-size:1rem}
-    .portrait .tag span{color:var(--muted);font-size:.85rem}
-
-    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:42px}
-    .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
-    .stat b{display:block;font-family:Sora,sans-serif;font-size:1.9rem;color:#fff}
-    .stat span{color:var(--muted);font-size:.92rem}
-
-    section.block{padding:72px 0}
-    section.alt{background:var(--bg2);border-block:1px solid var(--line)}
-    .head{max-width:680px;margin-bottom:34px}
-    .head h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;margin-bottom:10px}
-    .head p{color:var(--muted);margin:0}
-    .grid{display:grid;gap:18px}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
-    .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px;min-width:0}
-    .card h3{font-size:1.05rem;margin-bottom:8px}
-    .card p{margin:0;color:var(--muted);font-size:.95rem}
-    .icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(47,128,255,.15);color:var(--accent);margin-bottom:14px}
-    .icon svg{width:21px;height:21px}
-    .tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
-    .tags li{font-size:.78rem;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:#dbe6f7}
-    .kicker{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 6px}
-    .group-title{font-family:Sora,sans-serif;font-size:1.05rem;margin:34px 0 14px;color:#fff}
-    .group-title:first-of-type{margin-top:0}
-
-    .timeline{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-    .timeline li{display:grid;grid-template-columns:170px 1fr;gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 22px}
-    .when{color:var(--accent);font-weight:600;font-size:.9rem}
-    .timeline h3{font-size:1.02rem;margin-bottom:4px}.timeline p{margin:0;color:var(--muted);font-size:.93rem}
-
-    .company{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;background:linear-gradient(135deg,var(--surface),#12295a);border:1px solid var(--line);border-radius:20px;padding:26px}
-    .company img{width:64px;height:64px}
-    .company h3{font-size:1.25rem;margin-bottom:6px}.company p{margin:0;color:var(--muted)}
-
-    .contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
-    .links{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-    .links a{display:block;padding:14px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line);text-decoration:none;overflow-wrap:anywhere}
-    .links a:hover{border-color:var(--accent)}.links small{display:block;color:var(--muted);font-size:.78rem}
-    footer.site{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.9rem}
-    footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-    .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}.reveal.in{opacity:1;transform:none}
-
-    @media(max-width:960px){.hero-grid,.contact{grid-template-columns:1fr}.g3{grid-template-columns:repeat(2,1fr)}.portrait{order:-1;max-width:260px}.company{grid-template-columns:1fr}}
-    @media(max-width:760px){
-      .menu-btn{display:inline-block}
-      nav.primary{display:none;position:fixed;left:0;right:0;top:57px;bottom:0;background:var(--bg);overflow-y:auto;padding:8px 20px 80px;border-top:1px solid var(--line)}
-      nav.primary.open{display:block}
-      nav.primary ul{flex-direction:column;gap:0}
-      nav.primary a{font-size:17px;padding:14px 4px;color:#fff;border-bottom:1px solid var(--line);border-radius:0}
-      .hero{padding:40px 0 36px}.g3,.g2,.stats{grid-template-columns:1fr}
-      .timeline li{grid-template-columns:1fr;gap:6px}
-      .btn{flex:1 1 100%}
-      section.block{padding:52px 0}
-    }
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn{transition:none}}
-  </style>
+  <script>
+    document.documentElement.classList.add('js');
+    try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site">
-    <div class="wrap bar">
-      <a class="brand" href="#top" aria-label="Rushikesh Nargale, home"><img src="assets/rushikesh.jpg" alt="" width="28" height="28" /><span>Rushikesh Nargale</span></a>
-      <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <div class="bar">
+      <a class="brand" href="#top" aria-label="Rushikesh Nargale, home"><span class="mono" aria-hidden="true">RN</span><span class="brand-name">Rushikesh</span></a>
       <nav class="primary" id="menu" aria-label="Primary">
         <ul>
+          <li><a href="#doors">Explore</a></li>
           <li><a href="#work">Work</a></li>
+          <li><a href="#demos">Demos</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#skills">Skills</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#company">Company</a></li>
+          <li><a href="#experience">Journey</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <div class="tools">
+        <button class="theme-btn" type="button" aria-label="Switch to light mode">
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></svg>
+        </button>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
-      <div class="wrap">
-        <div class="hero-grid">
-          <div>
-            <p class="eyebrow">AI Automation Specialist · Pune</p>
-            <h1>I build <em>AI automation</em> and business apps that give teams their time back.</h1>
-            <p class="lead">I'm Rushikesh Nargale. I create workflow automation, AI assistants, custom internal apps, dashboards on Zoho and Tally data, and websites, using Python, n8n, OpenAI APIs, Google Workspace and AI tools such as ChatGPT, Claude and Grok.</p>
-            <div class="actions">
-              <a class="btn btn-primary" href="mailto:rushikeshnargale11@gmail.com?subject=Project%20enquiry">Work with me</a>
-              <a class="btn btn-ghost" href="#work">View my work</a>
-              <a class="btn btn-ghost" href="https://rushitech-ai.onrender.com" target="_blank" rel="noopener noreferrer">RushiTech.AI ↗</a>
-            </div>
+    <section class="hero" id="top" aria-labelledby="hero-h">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Automation Specialist · Pune</p>
+          <h1 id="hero-h"><span class="hi">Hi, I'm</span> Rushikesh<br />Nargale<span class="dot">.</span></h1>
+          <p class="role"><span class="sr-only">AI Automation Developer, App Builder and Dashboard Builder</span><span aria-hidden="true">I work as an</span> <span class="chip" aria-hidden="true"><span id="role-text">AI Automation Developer</span></span></p>
+          <p class="lead">I build <strong>AI automation</strong> and business apps that give teams their time back, using Python, n8n, OpenAI APIs, Google Workspace, Zoho and Tally data, and AI tools such as ChatGPT, Claude and Grok.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:rushikeshnargale11@gmail.com?subject=Project%20enquiry">Work with me <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#doors">Step inside</a>
           </div>
-          <figure class="portrait" style="margin:0">
-            <img src="assets/rushikesh.jpg" alt="Portrait of Rushikesh Nargale" width="360" height="450" fetchpriority="high" />
-            <figcaption class="tag"><strong>Rushikesh Nargale</strong><span>B.Tech in Artificial Intelligence · Terna Engineering College</span></figcaption>
-          </figure>
         </div>
-        <div class="stats" aria-label="Highlights">
-          <div class="stat"><b>8</b><span>custom business apps built</span></div>
-          <div class="stat"><b>3</b><span>dashboards: Zoho CRM, Zoho People and a Tally dashboard for a director</span></div>
-          <div class="stat"><b>2026</b><span>B.Tech in Artificial Intelligence</span></div>
+        <div class="stage" id="stage">
+          <div class="arch" aria-hidden="true"></div>
+          <img class="me" src="assets/rushikesh-cutout.webp" alt="Portrait of Rushikesh Nargale" width="900" height="1124" fetchpriority="high" />
+          <p class="float f1"><b>8</b><span>custom business apps</span></p>
+          <p class="float f2"><b>3</b><span>dashboards: Zoho CRM, Zoho People, Tally</span></p>
+          <p class="float f3"><b>2026</b><span>B.Tech in Artificial Intelligence</span></p>
         </div>
       </div>
     </section>
 
-    <section class="block reveal" id="work" aria-labelledby="work-h">
+    <section class="block doors-sec" id="doors" aria-labelledby="doors-h">
       <div class="wrap">
-        <div class="head">
-          <h2 id="work-h">Selected work</h2>
-          <p>Internal business apps and dashboards delivered for a client (name withheld), plus automation and machine learning projects.</p>
+        <div class="head center">
+          <p class="hand">pick a door</p>
+          <h2 id="doors-h">What's behind my work?</h2>
+          <p>Four rooms, four kinds of things I build. Open one to look inside.</p>
         </div>
-
-        <h3 class="group-title">Custom business apps and dashboards</h3>
-        <div class="grid g3">
-          <article class="card"><p class="kicker">AI assistant</p><h3>Policy assistant</h3><p>Employees ask questions about company and HR policies and get answers taken from the approved policy documents, with the source shown.</p></article>
-          <article class="card"><p class="kicker">Workflow</p><h3>Procurement and requisition tracker</h3><p>Raise requisitions, route them for approval and track every request with a clear status and history.</p></article>
-          <article class="card"><p class="kicker">Reporting</p><h3>Daily field reporting</h3><p>A mobile-friendly report form for field teams and a manager view showing who has reported and what was done.</p></article>
-          <article class="card"><p class="kicker">Tracking</p><h3>Asset tracking</h3><p>A central register of assets with assignment, location, status and change history.</p></article>
-          <article class="card"><p class="kicker">HR</p><h3>HR management, work status and staff directory</h3><p>Employee records and requests, a work-status board for teams, and a searchable staff directory with self-service.</p></article>
-          <article class="card"><p class="kicker">Dashboards</p><h3>Zoho CRM, Zoho People and Tally dashboards</h3><p>Management views built on live data: sales pipeline, attendance and headcount, and a read-only Tally dashboard for the director.</p></article>
+        <div class="doors">
+          <button type="button" class="door c1" data-room="automation" aria-expanded="false" aria-controls="room-automation">
+            <span class="frame"><span class="inside" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.500"/><circle cx="19" cy="12" r="2.500"/><circle cx="5" cy="18" r="2.500"/><path d="M7.500 6c5 0 4 6 9 6M7.500 18c5 0 4-6 9-6"/></svg></span><span class="leaf" aria-hidden="true"><i></i><i></i><b></b><em>01</em></span></span>
+            <span class="door-name">Automation</span><span class="door-sub">2 projects</span>
+          </button>
+          <button type="button" class="door c2" data-room="assistants" aria-expanded="false" aria-controls="room-assistants">
+            <span class="frame"><span class="inside" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.500 7.200L4 20l1-4.500A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg></span><span class="leaf" aria-hidden="true"><i></i><i></i><b></b><em>02</em></span></span>
+            <span class="door-name">AI Assistants</span><span class="door-sub">3 projects</span>
+          </button>
+          <button type="button" class="door c3" data-room="apps" aria-expanded="false" aria-controls="room-apps">
+            <span class="frame"><span class="inside" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.500"/><rect x="13" y="3" width="8" height="8" rx="1.500"/><rect x="3" y="13" width="8" height="8" rx="1.500"/><rect x="13" y="13" width="8" height="8" rx="1.500"/></svg></span><span class="leaf" aria-hidden="true"><i></i><i></i><b></b><em>03</em></span></span>
+            <span class="door-name">Business Apps</span><span class="door-sub">5 projects</span>
+          </button>
+          <button type="button" class="door c4" data-room="dashboards" aria-expanded="false" aria-controls="room-dashboards">
+            <span class="frame"><span class="inside" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="leaf" aria-hidden="true"><i></i><i></i><b></b><em>04</em></span></span>
+            <span class="door-name">Dashboards</span><span class="door-sub">3 dashboards</span>
+          </button>
         </div>
-
-        <h3 class="group-title">Automation and machine learning</h3>
-        <div class="grid g2">
-          <article class="card"><h3>Appointment booking AI voice assistant</h3><p>Handles scheduling requests, creates calendar events, stores bookings in Google Sheets and sends confirmation emails automatically.</p><ul class="tags"><li>n8n</li><li>OpenAI API</li><li>JavaScript</li><li>Google Calendar</li><li>Google Sheets</li></ul></article>
-          <article class="card"><h3>Automated lead management system</h3><p>Lead capture, API-based enrichment, sheet tracking, automated email sequences and AI voice follow-up support.</p><ul class="tags"><li>n8n</li><li>APIs</li><li>Google Sheets</li><li>Retell AI</li><li>Vapi</li></ul></article>
-          <article class="card"><h3>AI receptionist and support workflows</h3><p>Answers routine customer questions across chat and voice flows and routes complex cases to a person.</p><ul class="tags"><li>Voice AI</li><li>OpenAI</li><li>WhatsApp</li></ul></article>
-          <article class="card"><h3>AI-powered news automation</h3><p>An automation system that collects and processes Maharashtra news using AI services and n8n workflows.</p><ul class="tags"><li>n8n</li><li>AI services</li><li>Python</li></ul></article>
-          <article class="card"><h3>Diabetes prediction model</h3><p>A classifier that predicts diabetes risk from BMI, glucose, blood pressure and age, evaluated at roughly 85% accuracy.</p><ul class="tags"><li>Python</li><li>Scikit-learn</li><li>EDA</li></ul></article>
-          <article class="card"><h3>Remote Access Platform</h3><p>A remote access platform project. More detail is available on request.</p></article>
+        <div class="rooms" aria-live="polite">
+          <div class="room c1" id="room-automation"><h3>Automation room</h3><ul><li><a href="#p-leads">Automated lead management system</a></li><li><a href="#p-news">AI-powered Maharashtra news automation</a></li></ul></div>
+          <div class="room c2" id="room-assistants"><h3>AI assistants room</h3><ul><li><a href="#p-policy">Policy assistant</a></li><li><a href="#p-voice">Appointment booking AI voice assistant</a></li><li><a href="#p-reception">AI receptionist and support workflows</a></li></ul></div>
+          <div class="room c3" id="room-apps"><h3>Business apps room</h3><ul><li><a href="#p-procure">Procurement and requisition tracker</a></li><li><a href="#p-field">Daily field reporting</a></li><li><a href="#p-asset">Asset tracking</a></li><li><a href="#p-hr">HR management, work status and staff directory</a></li><li><a href="#p-remote">Remote Access Platform</a></li></ul></div>
+          <div class="room c4" id="room-dashboards"><h3>Dashboards room</h3><ul><li><a href="#p-dash">Zoho CRM: sales pipeline</a></li><li><a href="#p-dash">Zoho People: attendance and headcount</a></li><li><a href="#p-dash">Tally: read-only view for a director</a></li></ul></div>
         </div>
       </div>
     </section>
 
-    <section class="block alt reveal" id="services" aria-labelledby="svc-h">
+    <section class="block alt" id="work" aria-labelledby="work-h">
       <div class="wrap">
-        <div class="head"><h2 id="svc-h">What I can do for you</h2><p>Practical solutions built around your tools and your team.</p></div>
-        <div class="grid g3">
-          <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div><h3>Workflow and business automation</h3><p>n8n, Zapier, Make and Python workflows that connect your tools and remove repeated manual work.</p></article>
-          <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/><path d="M9 11h6M9 14h4"/></svg></div><h3>AI assistants and agents</h3><p>Chatbots, voice agents and document assistants that answer from your own information.</p></article>
-          <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div><h3>Custom apps and dashboards</h3><p>Internal tools, approval workflows and management dashboards on your own data.</p></article>
-          <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></div><h3>Zoho, Tally and API integration</h3><p>Zoho CRM, People and Expense automation, Tally data work and connections between your systems.</p></article>
-          <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Accounting data and MIS reports</h3><p>Tally bookkeeping support, reconciliation, GST data preparation and monthly MIS reports.</p></article>
-          <article class="card"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3>Websites, static and dynamic</h3><p>Fast company sites, or dynamic sites with a database and admin panel you can manage yourself.</p></article>
+        <div class="head reveal">
+          <p class="hand">selected work</p>
+          <h2 id="work-h">Things I have built</h2>
+          <p>Internal business apps and dashboards delivered for a client (name withheld), plus automation and machine learning projects. The screen recordings are my own demo apps with sample data, not client systems.</p>
+        </div>
+
+        <h3 class="cat"><span>01</span> AI assistants</h3>
+        <div class="stack">
+          <article class="proj c2" id="p-policy" data-demo="01" data-mock="chat"><div><p class="kicker">AI assistant</p><h4>Policy assistant</h4><p>Employees ask questions about company and HR policies and get answers taken from the approved policy documents, with the source shown.</p></div></article>
+          <article class="proj c1" id="p-voice" data-demo="13" data-mock="voice"><div><p class="kicker">Voice AI</p><h4>Appointment booking AI voice assistant</h4><p>Handles scheduling requests, creates calendar events, stores bookings in Google Sheets and sends confirmation emails automatically.</p><ul class="tags"><li>n8n</li><li>OpenAI API</li><li>JavaScript</li><li>Google Calendar</li><li>Google Sheets</li></ul></div></article>
+          <article class="proj c4" id="p-reception" data-demo="02" data-mock="reception"><div><p class="kicker">Support</p><h4>AI receptionist and support workflows</h4><p>Answers routine customer questions across chat and voice flows and routes complex cases to a person.</p><ul class="tags"><li>Voice AI</li><li>OpenAI</li><li>WhatsApp</li></ul></div></article>
+        </div>
+
+        <h3 class="cat"><span>02</span> Business apps</h3>
+        <div class="stack">
+          <article class="proj c3" id="p-procure" data-demo="16" data-mock="approve"><div><p class="kicker">Workflow</p><h4>Procurement and requisition tracker</h4><p>Raise requisitions, route them for approval and track every request with a clear status and history.</p></div></article>
+          <article class="proj c4" id="p-field" data-demo="20" data-mock="form"><div><p class="kicker">Reporting</p><h4>Daily field reporting</h4><p>A mobile-friendly report form for field teams and a manager view showing who has reported and what was done.</p></div></article>
+          <article class="proj c1" id="p-asset" data-demo="19" data-mock="table"><div><p class="kicker">Tracking</p><h4>Asset tracking</h4><p>A central register of assets with assignment, location, status and change history.</p></div></article>
+          <article class="proj c2" id="p-hr" data-demo="10" data-mock="people"><div><p class="kicker">HR</p><h4>HR management, work status and staff directory</h4><p>Employee records and requests, a work-status board for teams, and a searchable staff directory with self-service.</p></div></article>
+        </div>
+
+        <h3 class="cat"><span>03</span> Dashboards</h3>
+        <div class="stack">
+          <article class="proj c4" id="p-dash" data-demo="09" data-mock="chart"><div><p class="kicker">Dashboards</p><h4>Zoho CRM, Zoho People and Tally dashboards</h4><p>Management views built on live data: sales pipeline, attendance and headcount, and a read-only Tally dashboard for the director.</p><ul class="tags"><li>Zoho CRM</li><li>Zoho People</li><li>Tally</li></ul></div></article>
+        </div>
+
+        <h3 class="cat"><span>04</span> Automation and machine learning</h3>
+        <div class="stack">
+          <article class="proj c1" id="p-leads" data-demo="12" data-mock="flow"><div><p class="kicker">Automation</p><h4>Automated lead management system</h4><p>Lead capture, API-based enrichment, sheet tracking, automated email sequences and AI voice follow-up support.</p><ul class="tags"><li>n8n</li><li>APIs</li><li>Google Sheets</li><li>Retell AI</li><li>Vapi</li></ul></div></article>
+          <article class="proj c3" id="p-news" data-mock="news"><div><p class="kicker">Automation</p><h4>AI-powered news automation</h4><p>An automation system that collects and processes Maharashtra news using AI services and n8n workflows.</p><ul class="tags"><li>n8n</li><li>AI services</li><li>Python</li></ul></div></article>
+          <article class="proj c2" id="p-diab" data-mock="gauge"><div><p class="kicker">Machine learning</p><h4>Diabetes prediction model</h4><p>A classifier that predicts diabetes risk from BMI, glucose, blood pressure and age, evaluated at roughly 85% accuracy.</p><ul class="tags"><li>Python</li><li>Scikit-learn</li><li>EDA</li></ul></div></article>
+          <article class="proj c4" id="p-remote" data-mock="remote"><div><p class="kicker">Platform</p><h4>Remote Access Platform</h4><p>A remote access platform project. More detail is available on request.</p></div></article>
         </div>
       </div>
     </section>
 
-    <section class="block reveal" id="skills" aria-labelledby="skills-h">
-      <div class="wrap">
-        <div class="head"><h2 id="skills-h">Skills and tools</h2><p>Automation platforms, programming, AI/ML and business software.</p></div>
-        <div class="grid g2">
-          <article class="card"><h3>Automation and programming</h3><ul class="tags"><li>Python</li><li>n8n</li><li>Make</li><li>Zapier</li><li>SQL</li><li>Java</li><li>JavaScript</li><li>HTML</li><li>REST APIs</li><li>Webhooks</li><li>GitHub</li><li>Vapi</li><li>Retell AI</li></ul></article>
-          <article class="card"><h3>AI and machine learning</h3><ul class="tags"><li>OpenAI API</li><li>Gemini API</li><li>ChatGPT</li><li>Claude</li><li>Grok</li><li>Many other AI tools</li><li>LLMs</li><li>NLP</li><li>Scikit-learn</li><li>TensorFlow</li><li>Keras</li><li>Pandas</li><li>NumPy</li><li>Flask</li></ul></article>
-          <article class="card"><h3>Business software</h3><ul class="tags"><li>Zoho CRM</li><li>Zoho People</li><li>Zoho Expense</li><li>Tally</li><li>Google Workspace</li><li>Google Sheets</li><li>Google Calendar</li><li>WhatsApp</li></ul></article>
-          <article class="card"><h3>Web</h3><ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>HTML and CSS</li></ul></article>
-        </div>
-      </div>
+    <section class="block reel-sec" id="demos" aria-labelledby="demos-h">
+      <div class="wrap"><div class="head reveal"><p class="hand">see it working</p><h2 id="demos-h">22 working demos</h2><p>A short recording for each service I offer. Tap any screen to watch it. All data shown is sample data.</p></div></div>
+      <h3 class="wrap strip-title">AI and agents</h3>
+      <ul class="strip" aria-label="AI and agents demos">
+        <li><button type="button" class="shot" data-clip="01"><span class="screen-pic"><img src="assets/demo/01.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">AI Chatbots</span></button></li>
+        <li><button type="button" class="shot" data-clip="02"><span class="screen-pic"><img src="assets/demo/02.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">AI Voice Agents</span></button></li>
+        <li><button type="button" class="shot" data-clip="03"><span class="screen-pic"><img src="assets/demo/03.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">AI Agents</span></button></li>
+        <li><button type="button" class="shot" data-clip="04"><span class="screen-pic"><img src="assets/demo/04.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Document AI</span></button></li>
+        <li><button type="button" class="shot" data-clip="17"><span class="screen-pic"><img src="assets/demo/17.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">AI Automation Solutions</span></button></li>
+        <li><button type="button" class="shot" data-clip="05"><span class="screen-pic"><img src="assets/demo/05.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">AI Estimation and BOQ</span></button></li>
+        <li><button type="button" class="shot" data-clip="06"><span class="screen-pic"><img src="assets/demo/06.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">AI Tender Search Agent</span></button></li>
+      </ul>
+      <h3 class="wrap strip-title">Accounts, HR and sales</h3>
+      <ul class="strip" aria-label="Accounts, HR and sales demos">
+        <li><button type="button" class="shot" data-clip="07"><span class="screen-pic"><img src="assets/demo/07.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Accounts Automation</span></button></li>
+        <li><button type="button" class="shot" data-clip="08"><span class="screen-pic"><img src="assets/demo/08.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Accounting and Tally Support</span></button></li>
+        <li><button type="button" class="shot" data-clip="09"><span class="screen-pic"><img src="assets/demo/09.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Tally Integration</span></button></li>
+        <li><button type="button" class="shot" data-clip="10"><span class="screen-pic"><img src="assets/demo/10.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Zoho Automation</span></button></li>
+        <li><button type="button" class="shot" data-clip="11"><span class="screen-pic"><img src="assets/demo/11.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">HR Automation</span></button></li>
+        <li><button type="button" class="shot" data-clip="12"><span class="screen-pic"><img src="assets/demo/12.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Sales and CRM Automation</span></button></li>
+        <li><button type="button" class="shot" data-clip="13"><span class="screen-pic"><img src="assets/demo/13.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Appointment Booking</span></button></li>
+        <li><button type="button" class="shot" data-clip="14"><span class="screen-pic"><img src="assets/demo/14.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">MIS Reports and Dashboards</span></button></li>
+      </ul>
+      <h3 class="wrap strip-title">Workflows, software and web</h3>
+      <ul class="strip" aria-label="Workflows, software and web demos">
+        <li><button type="button" class="shot" data-clip="15"><span class="screen-pic"><img src="assets/demo/15.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Workflow Automation</span></button></li>
+        <li><button type="button" class="shot" data-clip="16"><span class="screen-pic"><img src="assets/demo/16.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Business Process Automation</span></button></li>
+        <li><button type="button" class="shot" data-clip="18"><span class="screen-pic"><img src="assets/demo/18.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Software and API Integration</span></button></li>
+        <li><button type="button" class="shot" data-clip="19"><span class="screen-pic"><img src="assets/demo/19.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Custom Software</span></button></li>
+        <li><button type="button" class="shot" data-clip="20"><span class="screen-pic"><img src="assets/demo/20.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Custom Business Apps</span></button></li>
+        <li><button type="button" class="shot" data-clip="21"><span class="screen-pic"><img src="assets/demo/21.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">Website Development</span></button></li>
+        <li><button type="button" class="shot" data-clip="22"><span class="screen-pic"><img src="assets/demo/22.webp" alt="" width="960" height="472" loading="lazy" /><span class="play" aria-hidden="true">▶</span></span><span class="shot-name">All services</span></button></li>
+      </ul>
     </section>
 
-    <section class="block alt reveal" id="experience" aria-labelledby="exp-h">
+    <section class="block alt" id="services" aria-labelledby="svc-h">
       <div class="wrap">
-        <div class="head"><h2 id="exp-h">Experience and education</h2></div>
-        <ol class="timeline">
-          <li><div class="when">Role</div><div><h3>AI Automation Developer · Worship Earth Foundation</h3><p>Automation and AI workflow development.</p></div></li>
-          <li><div class="when">Sep 2025 – Nov 2025</div><div><h3>AI Engineer Intern · Aveosoft Pvt Ltd</h3><p>AI-driven automation and machine learning pipelines, including internal workflows built with APIs and automation tools.</p></div></li>
-          <li><div class="when">Mar 2025 – Jul 2025</div><div><h3>Full Stack Java Trainee · Symbiosis Skills &amp; Professional University</h3><p>Four months of full stack Java training and a student attendance management system.</p></div></li>
-          <li><div class="when">Jul 2024 – Dec 2024</div><div><h3>Data Science Intern · Anyatam-Adhyayan Education Services Pvt. Ltd.</h3><p>Diabetes prediction project using exploratory data analysis and machine learning.</p></div></li>
-          <li><div class="when">2022 – 2026</div><div><h3>B.Tech in Artificial Intelligence · Terna Engineering College</h3><p>Undergraduate degree in artificial intelligence and machine learning.</p></div></li>
+        <div class="head reveal"><p class="hand">how I can help</p><h2 id="svc-h">What I can do for you</h2><p>Practical solutions built around your tools and your team.</p></div>
+        <ol class="services">
+          <li class="reveal"><h3>Workflow and business automation</h3><p>n8n, Zapier, Make and Python workflows that connect your tools and remove repeated manual work.</p></li>
+          <li class="reveal"><h3>AI assistants and agents</h3><p>Chatbots, voice agents and document assistants that answer from your own information.</p></li>
+          <li class="reveal"><h3>Custom apps and dashboards</h3><p>Internal tools, approval workflows and management dashboards on your own data.</p></li>
+          <li class="reveal"><h3>Zoho, Tally and API integration</h3><p>Zoho CRM, People and Expense automation, Tally data work and connections between your systems.</p></li>
+          <li class="reveal"><h3>Accounting data and MIS reports</h3><p>Tally bookkeeping support, reconciliation, GST data preparation and monthly MIS reports.</p></li>
+          <li class="reveal"><h3>Websites, static and dynamic</h3><p>Fast company sites, or dynamic sites with a database and admin panel you can manage yourself.</p></li>
         </ol>
       </div>
     </section>
 
-    <section class="block reveal" id="company" aria-labelledby="co-h">
+    <section class="block" id="skills" aria-labelledby="skills-h">
       <div class="wrap">
-        <div class="company">
-          <img src="assets/rushitech-mark.svg" alt="" width="64" height="64" />
-          <div>
-            <h3 id="co-h">RushiTech.AI</h3>
-            <p>My company for AI automation, custom business software and integrations, with services, case studies and a free assistant on the website.</p>
-          </div>
+        <div class="head reveal"><p class="hand">my toolbox</p><h2 id="skills-h">Skills and tools</h2></div>
+        <div class="skills">
+          <article class="skill c1 reveal"><h3>Automation and programming</h3><ul class="tags"><li>Python</li><li>n8n</li><li>Make</li><li>Zapier</li><li>SQL</li><li>Java</li><li>JavaScript</li><li>HTML</li><li>REST APIs</li><li>Webhooks</li><li>GitHub</li><li>Vapi</li><li>Retell AI</li></ul></article>
+          <article class="skill c2 reveal"><h3>AI and machine learning</h3><ul class="tags"><li>OpenAI API</li><li>Gemini API</li><li>ChatGPT</li><li>Claude</li><li>Grok</li><li>Many other AI tools</li><li>LLMs</li><li>NLP</li><li>Scikit-learn</li><li>TensorFlow</li><li>Keras</li><li>Pandas</li><li>NumPy</li><li>Flask</li></ul></article>
+          <article class="skill c3 reveal"><h3>Business software</h3><ul class="tags"><li>Zoho CRM</li><li>Zoho People</li><li>Zoho Expense</li><li>Tally</li><li>Google Workspace</li><li>Google Sheets</li><li>Google Calendar</li><li>WhatsApp</li></ul></article>
+          <article class="skill c4 reveal"><h3>Web</h3><ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li><li>HTML and CSS</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt" id="experience" aria-labelledby="exp-h">
+      <div class="wrap journey">
+        <div class="year-col">
+          <p class="hand">go back in time</p>
+          <h2 id="exp-h">Experience and education</h2>
+          <p class="big-year" id="big-year" aria-hidden="true">Role</p>
+        </div>
+        <ol class="timeline">
+          <li data-year="Role"><p class="when">Role</p><h3>AI Automation Developer · Worship Earth Foundation</h3><p>Automation and AI workflow development.</p></li>
+          <li data-year="2025"><p class="when">Sep 2025 – Nov 2025</p><h3>AI Engineer Intern · Aveosoft Pvt Ltd</h3><p>AI-driven automation and machine learning pipelines, including internal workflows built with APIs and automation tools.</p></li>
+          <li data-year="2025"><p class="when">Mar 2025 – Jul 2025</p><h3>Full Stack Java Trainee · Symbiosis Skills &amp; Professional University</h3><p>Four months of full stack Java training and a student attendance management system.</p></li>
+          <li data-year="2024"><p class="when">Jul 2024 – Dec 2024</p><h3>Data Science Intern · Anyatam-Adhyayan Education Services Pvt. Ltd.</h3><p>Diabetes prediction project using exploratory data analysis and machine learning.</p></li>
+          <li data-year="2022"><p class="when">2022 – 2026</p><h3>B.Tech in Artificial Intelligence · Terna Engineering College</h3><p>Undergraduate degree in artificial intelligence and machine learning.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block" id="company" aria-labelledby="co-h">
+      <div class="wrap">
+        <div class="company reveal">
+          <img src="assets/rushitech-mark.svg" alt="" width="72" height="72" />
+          <div><h2 id="co-h">RushiTech.AI</h2><p>My company for AI automation, custom business software and integrations, with services, case studies and a free assistant on the website.</p></div>
           <a class="btn btn-primary" href="https://rushitech-ai.onrender.com" target="_blank" rel="noopener noreferrer">Visit website ↗</a>
         </div>
       </div>
     </section>
 
-    <section class="block alt reveal" id="contact" aria-labelledby="contact-h">
+    <section class="block contact-sec" id="contact" aria-labelledby="contact-h">
       <div class="wrap contact">
-        <div>
-          <h2 id="contact-h" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:10px">Let's work together</h2>
-          <p style="color:var(--muted);margin:0 0 20px">Tell me what slows your team down and I will suggest a practical approach. Based in Pune, with a second address in Tuljapur.</p>
-          <a class="btn btn-primary" href="mailto:rushikeshnargale11@gmail.com?subject=Project%20enquiry">Send an email</a>
+        <div class="reveal">
+          <p class="hand">let's talk</p>
+          <h2 id="contact-h">Have a project<br />in mind?</h2>
+          <p class="muted">Tell me what slows your team down and I will suggest a practical approach. Based in Pune, with a second address in Tuljapur.</p>
+          <ul class="links">
+            <li><a href="mailto:rushikeshnargale11@gmail.com"><small>Email</small>rushikeshnargale11@gmail.com</a></li>
+            <li><a href="tel:+918668379629"><small>Phone</small>+91 86683 79629</a></li>
+            <li><a href="https://www.linkedin.com/in/rushikesh-nargale-945586288/" target="_blank" rel="noopener noreferrer"><small>LinkedIn</small>rushikesh-nargale</a></li>
+            <li><a href="https://github.com/Ru1221" target="_blank" rel="noopener noreferrer"><small>GitHub</small>github.com/Ru1221</a></li>
+          </ul>
         </div>
-        <ul class="links">
-          <li><a href="mailto:rushikeshnargale11@gmail.com"><small>Email</small>rushikeshnargale11@gmail.com</a></li>
-          <li><a href="tel:+918668379629"><small>Phone</small>+91 86683 79629</a></li>
-          <li><a href="https://www.linkedin.com/in/rushikesh-nargale-945586288/" target="_blank" rel="noopener noreferrer"><small>LinkedIn</small>rushikesh-nargale</a></li>
-          <li><a href="https://github.com/Ru1221" target="_blank" rel="noopener noreferrer"><small>GitHub</small>github.com/Ru1221</a></li>
-        </ul>
+        <form class="letter reveal" id="letter">
+          <label for="f-name">Your name</label>
+          <input id="f-name" type="text" autocomplete="name" required />
+          <label for="f-msg">What should we build?</label>
+          <textarea id="f-msg" rows="5" required></textarea>
+          <button class="btn btn-primary" type="submit">Open in my email app →</button>
+          <p class="note">Nothing is sent from this page. It opens a ready email that you can check and send.</p>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="site"><div class="wrap"><span>© 2026 Rushikesh Nargale</span><span>AI Automation Specialist · Pune, Maharashtra</span></div></footer>
+  <footer class="site-foot"><div class="wrap"><span>© 2026 Rushikesh Nargale</span><span>AI Automation Specialist · Pune, Maharashtra</span><a href="#top">Back to top ↑</a></div></footer>
 
-  <script>
-    (function () {
-      var btn = document.querySelector('.menu-btn'), nav = document.getElementById('menu');
-      function set(o) { nav.classList.toggle('open', o); btn.setAttribute('aria-expanded', String(o)); document.body.style.overflow = o ? 'hidden' : ''; }
-      btn.addEventListener('click', function () { set(!nav.classList.contains('open')); });
-      nav.addEventListener('click', function (e) { if (e.target.tagName === 'A') set(false); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
-      window.addEventListener('resize', function () { if (window.innerWidth > 760) set(false); });
-      var rev = document.querySelectorAll('.reveal');
-      if ('IntersectionObserver' in window) {
-        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.06 });
-        rev.forEach(function (el) { io.observe(el); });
-      } else { rev.forEach(function (el) { el.classList.add('in'); }); }
-      var links = document.querySelectorAll('nav.primary a'), map = {};
-      links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
-      if ('IntersectionObserver' in window) {
-        var so = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && map[e.target.id]) { links.forEach(function (a) { a.removeAttribute('aria-current'); }); map[e.target.id].setAttribute('aria-current', 'true'); } }); }, { rootMargin: '-45% 0px -50% 0px' });
-        Object.keys(map).forEach(function (id) { var s = document.getElementById(id); if (s) so.observe(s); });
-      }
-    })();
-  </script>
+  <dialog class="player" id="player" aria-labelledby="player-h">
+    <div class="player-top"><h2 id="player-h">Demo</h2><button type="button" class="close" aria-label="Close demo">✕</button></div>
+    <video id="player-video" controls muted playsinline loop></video>
+    <p>Demo app with sample data.</p>
+  </dialog>
+
+  <script src="assets/app.js" defer></script>
 </body>
 </html>
