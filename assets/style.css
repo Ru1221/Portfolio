@@ -215,7 +215,10 @@ h2{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:800;margin-bottom:14px}
 .letter input,.letter textarea{width:100%;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;resize:vertical;margin-bottom:6px}
 .note{font-size:.8rem;color:var(--muted);text-align:center}
 .site-foot{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
-.site-foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.site-foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.foot-logo img{width:150px;height:auto;border-radius:14px}
+.co-logo{width:220px;height:auto;border-radius:18px}
+.brand-logo{height:44px;width:auto;border-radius:12px;background:#fff}
 .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
 .js .reveal.in{opacity:1;transform:none}
 

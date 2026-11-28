@@ -149,7 +149,7 @@
   /* timeline year */
   var big = $('#big-year'), items = all('.timeline li'), current = null;
   function pick() {
-    var mark = window.innerHeight * 0.55, active = items[0];
+    var mark = window.innerHeight * (window.innerWidth > 960 ? 0.35 : 0.55), active = items[0];
     items.forEach(function (li) { if (li.getBoundingClientRect().top < mark) active = li; });
     if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) active = items[items.length - 1];
     if (active === current) return;
